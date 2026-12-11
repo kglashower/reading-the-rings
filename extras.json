@@ -1,0 +1,99 @@
+{
+  "_readme": "The few words on the site that are not in the paper. Edit here, then run: python3 generate.py",
+  "links": {
+    "tree": "https://kglashower.github.io/missiological-family-tree/",
+    "svn": "https://kglashower.github.io/something-versus-nothing/"
+  },
+  "figureCaption": "The rings show verdicts, not amounts. No ring is drawn to scale, and no width stands for a share of budget, staff, or time.",
+  "legend": {
+    "weight": "Weight: a thick ring means practice is thick there; a hairline means it is thin.",
+    "texture": "Texture: solid fits, broken lags, a scar contradicts."
+  },
+  "lenses": [
+    {
+      "id": "culture",
+      "short": "Culture",
+      "question": "What do these people stop for?",
+      "weight": "thick",
+      "texture": "solid",
+      "scar": "short"
+    },
+    {
+      "id": "leadership",
+      "short": "Leadership and operations",
+      "question": "Who can decide, and how would you know?",
+      "weight": "medium",
+      "texture": "broken",
+      "scar": ""
+    },
+    {
+      "id": "governance",
+      "short": "Governance",
+      "question": "What does the board watch, and what waits?",
+      "weight": "medium",
+      "texture": "half",
+      "scar": ""
+    },
+    {
+      "id": "funding",
+      "short": "Funding",
+      "question": "What is the unit someone pays for?",
+      "weight": "hair",
+      "texture": "solid",
+      "scar": "full"
+    },
+    {
+      "id": "spending",
+      "short": "Spending",
+      "question": "What is the largest line, and what follows it?",
+      "weight": "medium",
+      "texture": "broken",
+      "scar": ""
+    },
+    {
+      "id": "time",
+      "short": "Time, attention, and counting",
+      "question": "What number gets asked for first?",
+      "weight": "hair",
+      "texture": "solid",
+      "scar": "full"
+    }
+  ],
+  "swotHint": "Choose a quadrant to read it. Choose a need to see where it appears.",
+  "swotAxes": {
+    "internal": "Internal",
+    "external": "External",
+    "helpful": "Helpful",
+    "harmful": "Harmful"
+  },
+  "horizonHint": "Three rings not yet grown. They carry no verdict.",
+  "scenarioNames": [
+    "Unchanged",
+    "Forced from the funding side",
+    "The quiet one"
+  ],
+  "worksheet": {
+    "title": "Read your own rings",
+    "intro": "A stranger's audit for any team, church, or organization. A tree's label names its species; its rings record what actually happened to it. Your budget, dashboard, calendar, and org chart are your rings. Read them as someone who has never seen your mission statement.",
+    "steps": [
+      "The label. For each lens, first write what your organization says about itself. Use its own words: mission statement, values, website, reports.",
+      "The rings. Then write what a visitor would see. Describe practice, not intention.",
+      "Tick a verdict: does the practice fit what you say, lag behind it, or contradict it?",
+      "Shade the disc: heavy where practice is thick, light where it is thin, and a scar where it contradicts.",
+      "Write the stranger's sentence, then name your blind spots."
+    ],
+    "seeLine": "What a stranger would see",
+    "sentencePrompt": "Given only the rings, a stranger would say: \"Here is an organization that ...\"",
+    "blindTitle": "Blind spots",
+    "blind": [
+      "My seat. Where do I sit, and what can I not see from here?",
+      "My evidence. What am I relying on, and what does it over-record or leave out?",
+      "Who I have not asked. Which three conversations would test this?"
+    ],
+    "namePrompt": "Which unit, number, or pace that forms us should be named before God?",
+    "credit": "From Reading the Rings: Thick Theology, Thin Practice, by Kyle Glashower (Southeastern University, 2026). Free to copy and adapt.",
+    "sayLine": "What we say about ourselves"
+  },
+  "worksheetLead": "A two-page worksheet that carries the method only. For each of six lenses you write what your organization says about itself, then what a stranger would see, and give a verdict. It ends with the stranger's sentence and prompts for blind spots. Any team or church can use it.",
+  "worksheetButton": "Download the worksheet (PDF)"
+}

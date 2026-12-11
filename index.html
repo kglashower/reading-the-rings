@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading the Rings</title>
+  <meta name="description" content="Thick theology, thin practice: an analysis of OneHope's applied missiology, read from its rings.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top">Reading <span class="brand-thin">the</span> Rings</a>
+      <nav class="nav" aria-label="Sections">
+        <a class="nav-sib" id="nav-tree" href="#">← <span class="long">The </span>Tree</a>
+        <a class="nav-sib" id="nav-svn" href="#">← <span class="long">The </span>Weather</a>
+        <a href="#audit">The Rings</a>
+        <a href="#why">Why Thin</a>
+        <a href="#swot">SWOT</a>
+        <a href="#horizon">Horizon</a>
+        <a href="#worksheet">Worksheet</a>
+        <a href="#notes">Notes</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <span class="sun" aria-hidden="true">☀</span><span class="moon" aria-hidden="true">☾</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker" id="hero-kicker"></p>
+          <h1 class="title"><span class="t-main" id="t-main"></span><span class="t-sub"><span class="t-thick" id="t-thick"></span> <span class="t-thin" id="t-thin"></span></span></h1>
+          <p class="thesis" id="thesis"></p>
+          <p class="byline" id="byline"></p>
+        </div>
+        <div class="hero-disc" id="hero-disc" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <hr class="rule w-thick" aria-hidden="true">
+
+    <section id="rings" class="prose-section">
+      <div class="wrap">
+        <h2 id="intro-title"></h2>
+        <div class="prose" id="intro-prose"></div>
+        <h2 id="method-title" class="h2-sub"></h2>
+        <div class="prose" id="method-prose"></div>
+      </div>
+    </section>
+
+    <section id="audit" class="band-wood">
+      <div class="wrap">
+        <h2 id="audit-title"></h2>
+        <div class="audit-grid">
+          <aside class="audit-fig" aria-label="Cross-section of six rings">
+            <div class="fig-sticky">
+              <div class="disc" id="audit-disc"></div>
+            </div>
+            <div class="fig-notes">
+              <p class="caption" id="fig-caption"></p>
+              <ul class="legend" id="fig-legend"></ul>
+              <ol class="ring-list" id="ring-list"></ol>
+            </div>
+          </aside>
+          <div class="cards" id="cards"></div>
+        </div>
+
+        <div class="sentence-block" id="sentence-block">
+          <h3>The stranger's sentence</h3>
+            <p class="sentence-lead" id="sentence-lead"></p>
+            <blockquote class="sentence" id="sentence"></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="marks">
+      <div class="wrap">
+        <h2>The second rubric</h2>
+        <div class="prose" id="rubric-prose"></div>
+        <div class="marks" id="marks-list"></div>
+      </div>
+    </section>
+
+    <hr class="rule w-hair" aria-hidden="true">
+
+    <section id="why" class="prose-section">
+      <div class="wrap">
+        <h2 id="why-title"></h2>
+        <div class="prose" id="why-prose"></div>
+        <div class="two-reg" id="two-reg"></div>
+        <div class="prose" id="why-tail"></div>
+      </div>
+    </section>
+
+    <section id="swot" class="band-wood">
+      <div class="wrap">
+        <h2 id="swot-title"></h2>
+        <div class="prose" id="swot-intro"></div>
+        <p class="lead" id="swot-hint"></p>
+        <div class="swot-grid">
+          <div class="swot-fig">
+            <div class="disc" id="swot-disc"></div>
+            <div class="need-chips" id="need-chips" role="group" aria-label="The ten needs"></div>
+            <ul class="legend" id="need-legend"></ul>
+          </div>
+          <div class="swot-panel" id="swot-panel" aria-live="polite"></div>
+        </div>
+        <div class="callouts" id="swot-callouts"></div>
+        <h3 class="h3-sub" id="needs-title"></h3>
+        <p class="lead" id="needs-lead"></p>
+        <div class="table-scroll"><table class="needs" id="needs-table"></table></div>
+      </div>
+    </section>
+
+    <section id="blind" class="prose-section">
+      <div class="wrap">
+        <h2 id="blind-title"></h2>
+        <div class="prose" id="blind-prose"></div>
+      </div>
+    </section>
+
+    <hr class="rule w-med" aria-hidden="true">
+
+    <section id="horizon" class="band-wood">
+      <div class="wrap">
+        <h2 id="horizon-title"></h2>
+        <div class="prose" id="horizon-lead"></div>
+        <div class="horizon-grid">
+          <div class="horizon-fig">
+            <div class="disc" id="horizon-disc"></div>
+            <p class="caption" id="horizon-hint"></p>
+          </div>
+          <div class="scenarios" id="scenarios"></div>
+        </div>
+        <div class="prose" id="horizon-close"></div>
+      </div>
+    </section>
+
+    <section id="conclusion" class="prose-section">
+      <div class="wrap">
+        <h2 id="conclusion-title"></h2>
+        <div class="prose" id="conclusion-prose"></div>
+      </div>
+    </section>
+
+    <section id="worksheet" class="band-wood worksheet-section">
+      <div class="wrap worksheet-row">
+        <div>
+          <h2 id="ws-title"></h2>
+          <p class="lead" id="ws-lead"></p>
+        </div>
+        <p class="worksheet-actions">
+          <a class="btn" href="worksheet.pdf" download id="ws-button"></a>
+        </p>
+      </div>
+    </section>
+
+    <section id="notes" class="wrap notes-section">
+      <h2>Notes</h2>
+      <ol class="notes-list" id="notes-list"></ol>
+      <h2 class="h2-sub">Bibliography</h2>
+      <ul class="bib-list" id="bib-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p id="footer-byline"></p>
+    <p><a id="foot-tree" href="#">A Missiological Family Tree</a> · <a id="foot-svn" href="#">Something Versus Nothing</a></p>
+  </footer>
+
+  <script src="data.js?v=1"></script>
+  <script src="script.js?v=1"></script>
+</body>
+</html>
